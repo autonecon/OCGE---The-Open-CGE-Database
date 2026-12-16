@@ -1,0 +1,3 @@
+item,table,row,value,unit,decided_at,basis
+revenue,13-2,煤炭开采和洗选业 营业收入,31828.5,100 million RMB,2026-12-07,"China Statistical Yearbook 2025 table 13-2 (2024, industrial enterprises above designated size), Mining and Washing of Coal, Business Revenue; data/s11_2024_sources/chunk2/CHN/nbs_csy2025_E13-02.jpg (image-only publication). Read from the image."
+raw_coal_output,communique table 4,原煤,47.8,100 million t,2026-12-07,"NBS Statistical Communique on 2024 development (28 Feb 2025) table 4, raw coal 47.8 亿吨; data/s11_2024_sources/chunk2/CHN/nbs_communique_2024_zh.html. Yearbook 2025 table 13-12 not saved; the communique is the NBS headline for the same series (2022 yearbook 45.59 vs 2022 communique 45.6)."

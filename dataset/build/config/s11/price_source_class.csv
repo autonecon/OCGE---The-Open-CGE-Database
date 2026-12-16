@@ -1,0 +1,75 @@
+table,key,source_class,register
+electricity_tariffs_2022.csv,EGY,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,KAZ,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,UZB,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,DZA,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,BGD,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,IRQ,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,AZE,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,GHA,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,CHN,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,IDN,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,SAU,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,MEX,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,ZAF,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,THA,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,NGA,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,ARG,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,LKA,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,AGO,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,VEN,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,VNM,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,MYS,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,PAK,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+electricity_tariffs_2022.csv,TWN,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+ely_industrial_prices_2022.csv,AUS,A,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+ely_industrial_prices_2022.csv,BRA,B,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+ely_industrial_prices_2022.csv,CAN,B,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+ely_industrial_prices_2022.csv,COL,B,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+ely_industrial_prices_2022.csv,OMN,B,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,urals_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,rus_gas_regulated_value_low,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,rus_gas_regulated_value_high,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,rus_gas_domestic_use,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,sau_methane_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,ind_coal_pithead_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,idn_gas_hgbt_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,uzb_gas_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,aze_gas_industry_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,mys_gas_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,nga_gas_power_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,egy_gas_industry_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,kaz_gas_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,bhr_gas_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,per_gas_wellhead_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,omn_gas_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,tto_gas_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,dza_gas_industry_2010,A,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,jpn_ely_industrial_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,kor_ely_industrial_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,gbr_ely_nondomestic_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,hkg_ely_average_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,nzl_ely_commercial_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,zaf_eskom_coal_2022,B,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+transcribed_prices_2022.csv,chn_gas_nbs_2022,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+energy_route_observed.csv,RUS-BLR-gas,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+energy_route_observed.csv,RUS-ARM-gas,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+energy_route_observed.csv,QAT-ARE-gas,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+energy_route_observed.csv,QAT-OMN-gas,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+energy_route_observed.csv,DZA-TUN-gas,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+energy_route_observed.csv,TLS-AUS-gas,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+energy_route_observed.csv,SAU-BHR-oil,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+energy_route_observed.csv,ISR-PAL-ely,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+energy_route_observed.csv,ISR-JOR-gas,C,docs/data_2024/source_review/SOURCE_REGISTER_typed_values_2026-12-02.csv
+energy_route_observed_2024.csv,RUS-ARM-gas,B,dataset/build/config/s11/energy_route_observed_2024.csv (PSRC regulator presentation + Armstat; volume split labelled)
+energy_route_observed_2024.csv,DZA-TUN-gas,A,dataset/build/config/s11/energy_route_observed_2024.csv (Tunisia Ministry of Energy statistics)
+energy_route_observed_2024.csv,SAU-BHR-oil,B,dataset/build/config/s11/energy_route_observed_2024.csv (Bapco audited statements + MoFNE)
+energy_route_observed_2024.csv,ISR-PAL-ely,B,dataset/build/config/s11/energy_route_observed_2024.csv (IEC periodic report + PCBS)
+energy_route_observed_2024.csv,ISR-JOR-gas,B,dataset/build/config/s11/energy_route_observed_2024.csv (NewMed periodic report)
+energy_route_observed_2024.csv,QAT-ARE-gas,B,dataset/build/config/s11/energy_route_observed_2024.csv (Oxy 10-K volume and International realized price as proxy)
+energy_route_observed_2024.csv,QAT-OMN-gas,B,dataset/build/config/s11/energy_route_observed_2024.csv (OPEC ASB volume; Oxy 10-K price proxy)
+transcribed_prices_2022.csv,btn_ely_domestic_2022,A,dataset/data/s07_2024_sources/gold_btn/BTN/nsb_statistical_yearbook_2025.pdf
+energy_route_observed.csv,BTN-IND-ely,A,dataset/data/s07_2024_sources/gold_btn/BTN/nsb_statistical_yearbook_2025.pdf
+energy_route_observed_2024.csv,BTN-IND-ely,A,dataset/data/s07_2024_sources/gold_btn/BTN/nsb_statistical_yearbook_2025.pdf
+transcribed_prices_2022.csv,rus_coal_producer_2022,A,"config/s11/official_prices.csv (stress test B12, Rosstat table 24.21)"
+transcribed_prices_2022.csv,aus_gas_2024,A,dataset/data/s11_2024_sources/aus_gas (AEMO 2024 PDFs)

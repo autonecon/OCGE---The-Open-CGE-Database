@@ -1,0 +1,7 @@
+code,name,why
+VIR,U.S. Virgin Islands,S01 leaves VIR with a blank region (status "not in any scanned source"). E32 said VIR folds into USA. This prep does not override that map.
+ESH,Western Sahara,S01 status is UNMAPPED (in sources; needs a decision). Not assigned to a region.
+ATA,Antarctica,S01 status is UNMAPPED (in sources; needs a decision). Not assigned to a region.
+UMI,United States Minor Outlying Islands,S01 status is UNMAPPED (in sources; needs a decision). No 2022 volume in the series used here.
+GUF,French Guiana,"S01 lists GUF as ITIC/TiSMoS-only with no region. EIA has small 2024 electricity consumption (0.058 TWh); 2022 had no nonzero series. Held out, not assigned (2024 step 4)."
+MTQ,Martinique,"S01 lists MTQ as ITIC/TiSMoS-only with no region. EIA has small 2024 electricity consumption (0.093 TWh); 2022 had no nonzero series. Held out, not assigned (2024 step 4)."

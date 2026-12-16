@@ -1,0 +1,15 @@
+sector,exporter,importer,pipeline_share,source,decided_at,basis
+oil,CAN,USA,0.966,"Canada Energy Regulator, Crude Oil Export Summary figure data (crude_export_summary.xlsx, updated 5 Oct 2026; data/energy_route_modes_sources/): Fig. 2 pipeline 203,353 plus rail 8,324 10^3 m3 over Fig. 4 exports to the US (monthly PADD I-V rates x days) 219,122 10^3 m3 = 0.966 (2022). S08 books this share on land (otp, which carries pipelines and rail) and the rest by sea, so rail counts with pipeline; all pipeline and rail exports go to the US",2026-12-06,Route mode; official data (was 0.95 reviewer knowledge in v5.5)
+oil,USA,CAN,0.7,EIA and CER: US crude to Ontario and Quebec by Enbridge Lines 5 and 9; Atlantic refineries by tanker (estimate),2026-10-25 14:30 UTC,Estimate; route mode only
+oil,RUS,CHN,0.47,China customs 2022 crude from Russia 86.2 Mt; ESPO spur Skovorodino-Mohe 30 Mt/yr and the Atasu-Alashankou transit 10 Mt/yr by pipeline; the rest by tanker from Kozmino and western ports,2026-10-25 14:30 UTC,Pipeline capacity over customs volume; route mode only
+oil,KAZ,CHN,1.0,Kazakhstan-China pipeline (Atasu-Alashankou),2026-10-25 14:30 UTC,Landlocked route
+oil,KAZ,RUS,1.0,Pipeline deliveries to Russian refineries (Orsk; Samara),2026-10-25 14:30 UTC,Land route
+oil,RUS,BLR,1.0,Druzhba pipeline (Mozyr and Naftan refineries),2026-10-25 14:30 UTC,Landlocked importer
+oil,RUS,HUN,1.0,Druzhba southern branch,2026-10-25 14:30 UTC,Landlocked importer
+oil,RUS,SVK,1.0,Druzhba southern branch,2026-10-25 14:30 UTC,Landlocked importer
+oil,RUS,CZE,1.0,Druzhba southern branch,2026-10-25 14:30 UTC,Landlocked importer
+oil,RUS,POL,0.759,"Eurostat Comext DS-059334 (extra-EU imports by mode of transport), reporter PL, partner RU, HS 2709, 2022: fixed mechanism EUR 4,686.4 m of EUR 6,171.9 m = 0.759 by value (data/energy_route_modes_sources/ds059334_rus_2709_2022_2024.json)",2026-12-06,Route mode; official data (was 0.8 estimate in v5.5)
+oil,RUS,DEU,0.766,"Eurostat Comext DS-059334 (extra-EU imports by mode of transport), reporter DE, partner RU, HS 2709, 2022: fixed mechanism EUR 8,898.4 m of EUR 11,612.0 m = 0.766 by value (data/energy_route_modes_sources/ds059334_rus_2709_2022_2024.json)",2026-12-06,Route mode; official data (was 0.6 estimate in v5.5)
+oil,IRQ,TUR,1.0,Kirkuk-Ceyhan pipeline,2026-10-25 14:30 UTC,Land route
+oil,AZE,GEO,1.0,Baku-Tbilisi-Ceyhan and Baku-Supsa pipelines,2026-10-25 14:30 UTC,Land route
+gas,ISR,EGY,1.0,"Israel has no LNG export terminal: its gas to Egypt goes by the EMG pipeline (Ashkelon-El Arish) and through Jordan (FAJR / Arab Gas Pipeline); BACI codes part of it as HS 271111 (LNG). Reviewer knowledge, not a primary table; agent step 7 review (ISR-EGY pipeline gas)",2026-12-02,"Route mode only, used under margin choice gas_pipeline_routes (off in the 2022 v5.5 build)"

@@ -1,0 +1,23 @@
+region,marker,decided_at,basis
+SAU,dubai,2026-10-23,Gulf crude sold on Dubai/Oman pricing (EI note: Dubai dated)
+ARE,dubai,2026-10-23,Gulf crude on Dubai/Oman pricing
+KWT,dubai,2026-10-23,Gulf crude on Dubai/Oman pricing
+QAT,dubai,2026-10-23,Gulf crude on Dubai/Oman pricing
+OMN,dubai,2026-10-23,Gulf crude on Dubai/Oman pricing
+BHR,dubai,2026-10-23,Gulf crude on Dubai/Oman pricing
+IRQ,dubai,2026-10-23,Gulf crude on Dubai/Oman pricing
+IRN,dubai,2026-10-23,Gulf crude on Dubai/Oman pricing
+YEM,dubai,2026-10-23,Middle East crude on Dubai/Oman pricing
+SYR,dubai,2026-10-23,Middle East crude on Dubai/Oman pricing
+USA,wti,2026-10-23,US crude on WTI (Cushing)
+CAN,wti,2026-10-23,Canadian crude is priced off WTI
+NGA,forcados,2026-10-23,EI Nigerian Forcados FOB is the West African marker
+AGO,forcados,2026-10-23,West African crude; EI Forcados marker
+GNQ,forcados,2026-10-23,West African crude; EI Forcados marker
+GAB,forcados,2026-10-23,West African crude; EI Forcados marker
+COG,forcados,2026-10-23,West African crude; EI Forcados marker
+CMR,forcados,2026-10-23,West African crude; EI Forcados marker
+GHA,forcados,2026-10-23,West African crude; EI Forcados marker
+CIV,forcados,2026-10-23,West African crude; EI Forcados marker
+TCD,forcados,2026-10-23,West African pipeline export (Kribi); EI Forcados marker
+*,brent,2026-10-23,Every other exporter: EI Brent dated (Atlantic basin and the rest)

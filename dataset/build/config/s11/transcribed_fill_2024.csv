@@ -1,0 +1,4 @@
+item,decided_at,basis
+mys_gas_2022,2026-12-06,"No official 2024 regulated gas price: Suruhanjaya Tenaga says non-power gas prices are willing-buyer willing-seller from 1 Jan 2022 (dataset/data/s11_2024_sources/chunk1/MYS on); the TNB IAR 2024 and the Energy Commission handbook 2023 (data-2024/source_review/fetch/mys_tnb_mesh, 18086e52) give no 2024 gas price to power. The RM30 tier-1 figure is a broker note (secondary). Default rule."
+nga_gas_power_2022,2026-12-06,No 2024 domestic base price notice on the NMDPRA site (only the 2023 gas pricing regulations and a consultation paper; our browser search 6 Dec); 2.42 USD/MMBtu appears only in secondary copies. Default rule.
+tto_gas_2022,2026-12-06,"NGC has not published its 2024 annual report (publications page checked 6 Dec 2026; latest NGC AR 2023); the MEEI monthly bulletins 2024 give volumes, not prices. Default rule until the NGC AR 2024 appears."

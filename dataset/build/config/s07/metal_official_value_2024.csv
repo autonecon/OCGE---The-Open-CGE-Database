@@ -1,0 +1,5 @@
+region,hs_prefix,value_musd,source,url,decided_at,basis
+GIN,7108,4859.01,"BCRG Rapport annuel 2025 p.39 table: Or non monétaire 2024 USD 4 859,01 millions (data/bcrg_2025/)",https://www.bcrg-guinee.org,2026-12-08,Exporter's own figure (GTAP 7 ch.9A).
+GIN,2606,6085.33,"BCRG Rapport annuel 2025 p.40: bauxite exports USD 6 085,33 millions in 2024, 136,31 Mt (data/bcrg_2025/)",https://www.bcrg-guinee.org,2026-12-08,"FOB value of bauxite (HS 2606), exporter's own figure."
+KGZ,7108,2506.1,"NBKR Balance of Payments 2024, Table 1 p.8 (data/nbkr_bop_2024/nbkr_bop_2024.pdf)",https://www.nbkr.kg,2026-12-08,Exporter's own BoP non-monetary gold.
+ZMB,740,7572.9,"Bank of Zambia Annual Report 2025 ch.8, Table 8.1 p.47: copper exports 2024r USD 7,493.9 m (BoP, fob); Table 8.2 p.48: 801,415.8 t at 9,317.3 USD/t; Table 8.3 p.49: copper wire USD 79.0 m (data/boz_2025/). Cap on HS 740x = 7,493.9 + 79.0.",https://www.boz.zm,2026-12-12,See config/s07/metal_reexport_2024.csv ZMB 740.

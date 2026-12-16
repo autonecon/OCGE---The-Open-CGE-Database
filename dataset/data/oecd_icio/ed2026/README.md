@@ -1,0 +1,12 @@
+# OECD ICIO 2026 edition, 2024 table (regional blocks summed into ROW)
+
+- **Source page:** https://www.oecd.org/en/data/datasets/inter-country-input-output-tables.html ("2026 release (regular ICIO)"; mid-November 2026)
+- **Origin:** `2020-2024_SML.zip`, downloaded in a browser on 30 Nov 2026 (the site blocks scripted downloads). The unzipped yearly csv files are in project files `data-2024/step0/icio_2026/` with `SHA256SUMS.txt`; source `2024_SML.csv` SHA-256 `b432fe482d0025863cc3ba7388e86541f40a227e95a46fd27fb6fa62fbac3e3f`.
+- **Licence:** OECD terms; CC BY 4.0.
+- **Edition facts:** 1995-2024; 50 industries (same as 2025 edition); 2023 and 2024 extended from the latest supply-use tables and held to 2024 national accounts, balance of payments and trade data (the independent review, `ANSWERS_icio_2026_edition_2026-11-30.md`, quoting the TiVA 2026 Annex A). 2022 is revised.
+- **What `collapse_blocks.py` does:** the 2026 edition has 83 countries plus 12 regional blocks (A2_X A7_X A9_X E_O F4_X F6_X O_O S2_X S3_X S4_X S7_X S8_X) plus a residual ROW. Our build keeps one ROW (opened later with BACI and BaTIS shares), so every block row and column is added into ROW. It is an exact sum: world total and every country-to-country cell unchanged (the script checks both). Output layout = 2025 edition SML: 84 economies (83 + ROW), new countries KEN, MUS, ZMB.
+- **Reproduce:** `python3 collapse_blocks.py <icio_2026>/2024_SML.csv 2024_SML.csv`.
+- **Use:** register key `icio_sml` at base year 2024 (`build/config/source_files.csv`); IO_YEAR = 2024 (decided 30 Nov 2026 09:04 UTC).
+- **Known source imbalance:** as in the 2025 edition, published OUT differs slightly from column and row sums (max 1.2% of a column in 2024, 0.6% in the 2025-edition 2022 table); S03's sector balance removes it.
+- **Annex (supplementary notes, Oct 2026):** `ICIO2026_annex_supplementary_notes.pdf`, uploaded 30 Nov 2026 (browser download from the source page), SHA-256 `8918e862bb715cb2fb693ceb69cfbc99fc988c6a6d0c28cf1a24678acd8f2aed`. It lists the 83 countries and 13 regions (Table 1) and the supply-use / input-output tables used by country and year (Figure 1): 31 economies have an official table for 2023 and 9 for 2024 (CMR CZE JPN KAZ PER RWA TWN UKR USA). It does **not** list which countries are in each regional block.
+- **Residual ROW (WXD) in 2024 is a balancing item:** GDP 85 bn USD but household consumption 945 bn and imports 907 bn (exports 8 bn); see `build/tools/icio2026_block_aggregates.py` and `docs/data_2024/s03_s05_2024/NOTE_icio2026_row_blocks_2024.md`.

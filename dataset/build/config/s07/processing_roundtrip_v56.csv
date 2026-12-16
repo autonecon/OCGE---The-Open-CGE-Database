@@ -1,0 +1,2 @@
+region,partner,hs_prefix,source,decided_at,basis
+SVN,CHE,30,"BACI HS17 V202601 2022: SVN->CHE HS 30 7.20 bn, CHE->SVN 6.68 bn. World Bank WDI BoP 2022 (data/wdi_bop): SVN goods exports 44.9 bn vs BACI 55.5 (gap 10.7), imports 47.1 vs BACI 62.0 CIF. Eurostat bop_its6_det 2022: SVN SA credit 217.5 MEUR, of which Switzerland 96.2 (data/eurostat_svn_processing/).",2026-12-12,"As the 2024 row: goods for processing returned to the Swiss owner, both legs removed (BPM6 10.62-10.64; GTAP 12 ch.10B drops the SA fee). v5.6 only; v6.2 (base file) keeps the choice off."

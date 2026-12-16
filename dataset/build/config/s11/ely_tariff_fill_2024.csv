@@ -1,0 +1,8 @@
+region,decided_at,basis
+KAZ,2026-12-07,KEGOC / Samruk-Energy 2024 reports give wholesale and transmission prices only; no official national end-user average for 2024.
+ARG,2026-12-07,CAMMESA 2024 gives wholesale (MEM) prices only; no official national end-user average for 2024.
+VEN,2026-12-07,"No official 2024 electricity tariff or average price published (agent search, chunk 3)."
+IRQ,2026-12-07,"No official 2024 Ministry of Electricity tariff or average price found (agent search, chunk 2)."
+CHN,2026-12-07,"No official national average sales price for 2024 (NEA and CEC publish none). Cross-check only: CSG 2024 power revenue 8,318.26 bn x0.1 RMB / 14,545 x0.1 TWh = 0.572 RMB/kWh (CCXI rating report, a secondary compilation, chunk2/CHN)."
+PAK,2026-12-07,NEPRA SOI 2025 (FY2024-25) not saved (332 MB) and billed amounts look tax-inclusive (the 2022 row was held as secondary_only for the same reason); no clean calendar-2024 figure.
+EGY,2026-12-07,"EEHC total revenues jump from 332.3 bn EGP (FY2023/24, 179,193 GWh = 1.85/kWh) to 869.7 bn (FY2024/25, 188,776 GWh = 4.61/kWh) while the tariffs in force to June 2025 are 0.95-2.34 EGP/kWh (AR 2024/25 p.98): a scope break, so the 2022 revenue-per-kWh measure cannot be carried to calendar 2024."

@@ -1,0 +1,3 @@
+map,solver,decided_at,basis
+alone_dza,exact,2026-11-01T03:57Z,"Beta v6: alone_dza stalls at ITERATION_LIMIT with the zero Hessian (also at 20,000 iterations), and calibrates and passes every S16 test with the exact Hessian (diagnostic 2026-10-31). Every other map keeps the zero Hessian. The exact Hessian is GTAPv7-Julia's default (S16_SOLVER=exact)."
+alone_irn,exact,2026-11-06T06:15Z,"v6.1: with Iran's labour share scaled to its own UN SNA total (0.42 -> 0.36 of factor payments), alone_irn stops at ITERATION_LIMIT with the zero Hessian (3,000 iterations) and calibrates and passes every S16 test with the exact Hessian (diagnostic 2026-11-06). Same treatment as alone_dza. Every other map keeps the zero Hessian."

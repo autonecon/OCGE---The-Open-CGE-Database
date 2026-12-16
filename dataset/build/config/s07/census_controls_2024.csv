@@ -1,0 +1,7 @@
+item,value,decided_at,basis
+PR_exports,24785.2,2026-12-01,"API TOTAL FOR ALL COUNTRIES on exports/statehs, STATE=PR, time=2024-12, COMM_LVL=HS6, field ALL_VAL_YR. The raw total is 24785188504 USD, recorded here as 24785.2 USD million."
+PR_imports,25521.6,2026-12-01,"API TOTAL FOR ALL COUNTRIES on imports/statehs, STATE=PR, time=2024-12, COMM_LVL=HS6, field GEN_VAL_YR. The raw total is 25521620838 USD, recorded here as 25521.6 USD million."
+VI_exports,2398.0,2026-12-01,"API TOTAL FOR ALL COUNTRIES on exports/statehs, STATE=VI, time=2024-12, COMM_LVL=HS6, field ALL_VAL_YR. The raw total is 2397965102 USD, recorded here as 2398.0 USD million."
+VI_imports,312.3,2026-12-01,"API TOTAL FOR ALL COUNTRIES on imports/statehs, STATE=VI, time=2024-12, COMM_LVL=HS6, field GEN_VAL_YR. The raw total is 312318522 USD, recorded here as 312.3 USD million."
+excluded_sectors,unmapped wat pub art ely,2026-10-21,"Chapter 98 has no S01 sector and is stored as unmapped. wat, pub, art and ely are not S07 goods. They stay in the Census file and are dropped by the carve."
+excluded_limit,650,2026-10-21,The addendum caps the excluded value at 0.65 USD billion (650 USD million).

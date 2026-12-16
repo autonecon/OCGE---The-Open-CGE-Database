@@ -1,0 +1,30 @@
+# IFPRI Social Accounting Matrices (raw, public)
+
+- **Version:** IFPRI Nexus SAMs on Harvard Dataverse, one file per country (years 2018 to 2023, table below); 15 used at base year 2024 (ETH GHA GTM HND LKA MLI MWI NER NPL PNG RWA SDN SLE TZA UGA)
+
+Source: IFPRI Dataverse on Harvard Dataverse. Downloaded 2026-10-26 with the public Dataverse API (`/api/access/datafile/<id>?format=original`, the original CSV upload). Rwanda needed no guestbook. The other 17 datasets require the IFPRI Guestbook 2021 (guestbook 380); it was completed through the API (name and institution Matra),'s approval.
+
+Licence: Dataverse reports no standard licence (licence field empty), only custom terms: the IFPRI Datasets Terms of Use Statement (IFPRI treats its data as global public goods with unrestricted public access; the version is shown per dataset below).
+
+| Country | Year | DOI | Dataverse version | Original file name | Size (bytes) | sha256 | Downloaded | Terms |
+|---|---|---|---|---|---|---|---|---|
+| Kenya | 2023 | [doi:10.7910/DVN/4CNPIE](https://doi.org/10.7910/DVN/4CNPIE) | 1.0 | IFPRI_SAM_KEN_2023_SAM.csv | 37928 | `6bc863552382765d02bcc4efccbc19d66b0070e18324f8e56c9fbe7ba022a071` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (May 2025) |
+| Ethiopia | 2022 | [doi:10.7910/DVN/UNGXIW](https://doi.org/10.7910/DVN/UNGXIW) | 1.0 | IFPRI_SAM_ETH_2022_SAM.csv | 45801 | `342f40d962e773fe3744faae29e821a90d3b711fc981c499d1b23fcfddd74efc` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Tanzania | 2022 | [doi:10.7910/DVN/CFYF98](https://doi.org/10.7910/DVN/CFYF98) | 1.0 | IFPRI_SAM_TZA_2022_SAM.csv | 50658 | `78db365eac99a3cb75bc63dc1402d2805f324b3bc12dd8e72807f51047df28c5` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Uganda | 2022 | [doi:10.7910/DVN/LKK29W](https://doi.org/10.7910/DVN/LKK29W) | 1.0 | IFPRI_SAM_UGA_2022_SAM.csv | 47724 | `d0572d45dc96666b001f1a1d97f6a262e9b7285e023f02494a6fbd2fb0abf774` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Ghana | 2022 | [doi:10.7910/DVN/OPGYHL](https://doi.org/10.7910/DVN/OPGYHL) | 1.0 | IFPRI_SAM_GHA_2022_SAM.csv | 37984 | `bd2f31a5e86176a546e45153aea221bd6df5fd280876db910354366d35a281f8` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Rwanda | 2022 | [doi:10.7910/DVN/JRLHAT](https://doi.org/10.7910/DVN/JRLHAT) | 1.0 | IFPRI_SAM_RWA_2022_SAM.csv | 45602 | `b6c09be1c6882458276691ea405dfec0e0593ac13306a486266ded6a280b7454` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Malawi | 2022 | [doi:10.7910/DVN/RX3FYD](https://doi.org/10.7910/DVN/RX3FYD) | 1.0 | IFPRI_SAM_MWI_2022_SAM.csv | 46499 | `dfe006bdece1b05e944c1a92eb2c12eb3d6f66e84e00147bf0a9fd3a2828699c` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Tajikistan | 2022 | [doi:10.7910/DVN/ASZFUC](https://doi.org/10.7910/DVN/ASZFUC) | 1.0 | IFPRI_SAM_TJK_2022_SAM.csv | 36900 | `07ade646d10a9712437540f2bcd55923b3f403caca7806e568d6ad83ffc13694` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Nepal | 2022 | [doi:10.7910/DVN/FPQHBR](https://doi.org/10.7910/DVN/FPQHBR) | 1.0 | 002_IFPRI_SAM_NPL_2022_SAM.csv | 35332 | `f4cf8abc34fe5b8a83aa12aaac17a577f23946b3b36f01b63160702472832a00` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Sri Lanka | 2023 | [doi:10.7910/DVN/J65L1Y](https://doi.org/10.7910/DVN/J65L1Y) | 1.0 | 002_IFPRI_SAM_LKA_2023_SAM.csv | 37845 | `2e866b0041100a9548eff6e47cc89d3d17195ab4ee80d6540310e0c359edbe51` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Sierra Leone | 2023 | [doi:10.7910/DVN/LSMGLL](https://doi.org/10.7910/DVN/LSMGLL) | 1.0 | 002_IFPRI_SAM_SLE_2023_SAM.csv | 37626 | `5faf34113bd3776388038fb0aecbefedaafbaef5428b8bbe57e8b05b943884aa` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Papua New Guinea | 2023 | [doi:10.7910/DVN/VXRM8G](https://doi.org/10.7910/DVN/VXRM8G) | 1.0 | IFPRI_SAM_PNG_2023_SAM.csv | 39585 | `af0d837523e498f21b3f176fa2d2c391d5e1f550aa7fad0c6bd65435d37a16bb` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (May 2025) |
+| Guatemala | 2021 | [doi:10.7910/DVN/Y3UTRM](https://doi.org/10.7910/DVN/Y3UTRM) | 1.0 | IFPRI_SAM_GTM_2021_SAM.csv | 55672 | `4d385f33d7dfd964dfed59f9022154ec2f068b2261e4b7ce34f6f99dbb46f814` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Sudan | 2021 | [doi:10.7910/DVN/IKW7UT](https://doi.org/10.7910/DVN/IKW7UT) | 1.1 | IFPRI_SAM_SDN_2021_SAM.csv | 32737 | `c7edda81dd6121e6fcc77fe8ec7d854b51c5f1e3d786287b0fde959a1e3b3af2` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Zambia | 2021 | [doi:10.7910/DVN/MYDTH5](https://doi.org/10.7910/DVN/MYDTH5) | 1.1 | IFPRI_SAM_ZMB_2021.csv | 47607 | `2ecd0bfa8c843ad754291e1ccebaa51f7d914c25a0cf33a9429e24fd08255df7` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Honduras | 2019 | [doi:10.7910/DVN/Z0UIKQ](https://doi.org/10.7910/DVN/Z0UIKQ) | 1.0 | IFPRI_SAM_HND_2019_SAM.csv | 33234 | `490cc36d01bb5f398e5bf88dfed2a124a0cc7b69e4c844b91174ea239cf7f442` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Mali | 2018 | [doi:10.7910/DVN/WRHK8L](https://doi.org/10.7910/DVN/WRHK8L) | 1.0 | 002_IFPRI_SAM_MLI_2018_SAM.csv | 19641 | `a6d961c9528a49473391d9af9b1f2121c79bab36d746b4fc2aa009d1fb37be5a` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+| Niger | 2018 | [doi:10.7910/DVN/VHXYGI](https://doi.org/10.7910/DVN/VHXYGI) | 1.0 | 002_IFPRI_SAM_NER_2018_SAM.csv | 19288 | `88a0d72ec6a21617ac24333a0e18e17918f1bb2af3826ed5e507c653d421857b` | 2026-10-26 | IFPRI Datasets Terms of Use Statement (December 2019) |
+
+Notes: Zambia's SAM file is named `IFPRI_SAM_ZMB_2021.csv` (no `_SAM` suffix). Nepal, Sri Lanka, Sierra Leone, Mali and Niger files carry a `002_` prefix. Several files start with a UTF-8 byte-order mark. Sizes match Dataverse's reported original file sizes. No file is over 95 MB, so no split files are needed.

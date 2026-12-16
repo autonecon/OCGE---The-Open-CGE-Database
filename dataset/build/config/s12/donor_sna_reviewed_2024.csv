@@ -1,0 +1,2 @@
+region,year,table,reason,date
+KWT,2023,2.3,"B1g 57,325.2 - D1 19,188.5 - B2g 41,999.5 = -3,862.9 m KWD (-6.7% of B1g): other net production taxes are negative (production subsidies at basic prices). A missing B2g or B3g row would raise the remainder, not make it negative, and D1 + B2g alone already exceed B1g, so the own D1 share 0.314 = D1 / (D1 + B2g) uses both rows the page prints (UNdata SNA Table 2.3 series 100, 2023; dataset/data/unsd_sna_income/sna_d1_b2g_b3g_2019_2024.csv)",2026-12-07
