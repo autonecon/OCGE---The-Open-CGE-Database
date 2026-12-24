@@ -1,0 +1,23 @@
+gtap_geo,crude_marker,margin_hub,decided_at,basis
+NAMR,wti,usgc,2026-10-23,Americas: WTI + EI USGC medium sour coking margin
+CAMR,wti,usgc,2026-10-23,Americas
+CARB,wti,usgc,2026-10-23,Americas
+CAMR+CARB,wti,usgc,2026-10-23,Americas
+SAMR,wti,usgc,2026-10-23,Americas
+NEUR,brent,nwe,2026-10-23,Europe: Brent + EI NWE light sweet cracking margin
+WEUR,brent,nwe,2026-10-23,Europe
+SEUR,brent,nwe,2026-10-23,Europe
+EEUR,brent,nwe,2026-10-23,Europe and Russia
+EEUR+SEUR,brent,nwe,2026-10-23,Europe
+NEUR+SEUR+WEUR,brent,nwe,2026-10-23,Europe
+CEAS,brent,nwe,2026-10-23,Central Asia trades west (CPC blend on Brent)
+NAFR,brent,nwe,2026-10-23,Africa: Atlantic/Mediterranean basin
+WAFR,brent,nwe,2026-10-23,Africa
+CAFR,brent,nwe,2026-10-23,Africa
+EAFR,brent,nwe,2026-10-23,Africa
+SAFR,brent,nwe,2026-10-23,Africa
+WEAS,dubai,singapore,2026-10-23,Middle East: Dubai + EI Singapore medium sour hydrocracking margin
+STAS,dubai,singapore,2026-10-23,Asia
+SEAS,dubai,singapore,2026-10-23,Asia
+EAAS,dubai,singapore,2026-10-23,Asia
+OCEN,dubai,singapore,2026-10-23,Asia-Pacific
